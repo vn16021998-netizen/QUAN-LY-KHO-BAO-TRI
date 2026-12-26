@@ -38,3 +38,16 @@ dialog form { display: flex; flex-direction: column; gap: var(--space-3); }
 .dang-nhap { max-width: 360px; width: 100%; margin: var(--space-6) auto; display: flex; flex-direction: column; gap: var(--space-4); }
 /* Điện thoại: nhường chỗ cho tên app; tên người dùng xem ở mục Thêm */
 @media (max-width: 480px) { .nn-header-end { display: none; } }
+.anh { max-width: 100%; max-height: 260px; border-radius: var(--radius-md); border: 1px solid var(--line); }
+input[type=file] { font: inherit; max-width: 100%; }
+/* Xuất PDF: khi in chỉ hiện bảng trong #in */
+#in { display: none; }
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  body > *:not(#in) { display: none !important; }
+  #in { display: block; color: black; background: white; font-size: 10px; line-height: 14px; }
+  #in h1 { font-size: 16px; line-height: 22px; margin: 0; }
+  #in table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  #in th, #in td { border: 1px solid gray; padding: 2px 4px; text-align: left; vertical-align: top; }
+  #in thead { display: table-header-group; }
+}
