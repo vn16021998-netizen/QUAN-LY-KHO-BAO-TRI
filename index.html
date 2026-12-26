@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kho bảo trì</title>
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="nutrinest.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-dept="kho">
+  <header class="nn-header">
+    <div class="nn-header-logo"><img src="logo.png" alt="NutriNest"></div>
+    <div class="nn-header-title">
+      <span class="nn-header-dept"><svg class="nn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v9l-9 4-9-4V8z"/><path d="M3 8l9 4 9-4"/><path d="M12 12v9"/></svg> KV</span>
+      <span class="nn-header-app">Kho bảo trì</span>
+    </div>
+    <div class="nn-header-end"><span class="nn-header-user" id="ten-toi"></span></div>
+  </header>
+  <main id="man-hinh"></main>
+  <nav id="thanh-tab" hidden></nav>
+  <dialog id="hop"></dialog>
+  <div id="bao" role="status" aria-live="polite" popover="manual"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
