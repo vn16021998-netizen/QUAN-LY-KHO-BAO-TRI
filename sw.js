@@ -1,5 +1,5 @@
 // Luôn lấy bản mới từ mạng; chỉ dùng bản lưu khi mất mạng (để mở được khung app).
-const KHO = "kho-v2";
+const KHO = "kho-v3";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", e => {
